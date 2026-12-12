@@ -1,0 +1,86 @@
+AI-ML-Learning/
+│
+├── 01-Python-For-DataScience/
+│   ├── 01-Python-Revision/
+│   ├── 02-NumPy/
+│   │   ├── 01-Basics/
+│   │   ├── 02-Array-Creation/
+│   │   ├── 03-Indexing-Slicing/
+│   │   ├── 04-Reshaping/
+│   │   ├── 05-Broadcasting/
+│   │   ├── 06-Mathematical-Operations/
+│   │   ├── 07-Statistical-Functions/
+│   │   ├── 08-Assignments/
+│   │   └── 09-Mini-Projects/
+│   │
+│   ├── 03-Pandas/
+│   ├── 04-Matplotlib/
+│   └── 05-Seaborn/
+│
+├── 02-Mathematics-For-ML/
+│   ├── 01-Linear-Algebra/
+│   ├── 02-Statistics/
+│   ├── 03-Probability/
+│   ├── 04-Differentiation/
+│   └── 05-Calculus/
+│
+├── 03-Machine-Learning/
+│   ├── 01-Introduction/
+│   ├── 02-Linear-Regression/
+│   ├── 03-Logistic-Regression/
+│   ├── 04-Decision-Trees/
+│   ├── 05-Random-Forest/
+│   ├── 06-KNN/
+│   ├── 07-SVM/
+│   ├── 08-Clustering/
+│   ├── 09-Model-Evaluation/
+│   └── 10-Projects/
+│
+├── 04-Deep-Learning/
+│   ├── 01-Neural-Networks/
+│   ├── 02-ANN/
+│   ├── 03-CNN/
+│   ├── 04-RNN/
+│   ├── 05-LSTM/
+│   └── 06-Projects/
+│
+├── 05-NLP/
+│   ├── 01-Text-Processing/
+│   ├── 02-Tokenization/
+│   ├── 03-Word-Embeddings/
+│   ├── 04-Transformers/
+│   └── 05-Projects/
+│
+├── 06-LLM/
+│   ├── 01-LLM-Fundamentals/
+│   ├── 02-LLM-Architecture/
+│   ├── 03-Prompt-Engineering/
+│   ├── 04-LLM-APIs/
+│   └── 05-Fine-Tuning/
+│
+├── 07-Generative-AI/
+│   ├── 01-GenAI-Fundamentals/
+│   ├── 02-OpenAI-API/
+│   ├── 03-LangChain/
+│   ├── 04-LangGraph/
+│   └── 05-Projects/
+│
+├── 08-RAG-And-AI-Agents/
+│   ├── 01-Vector-Databases/
+│   ├── 02-Embeddings/
+│   ├── 03-RAG/
+│   ├── 04-AI-Agents/
+│   └── 05-Agentic-Workflows/
+│
+├── 09-End-To-End-Projects/
+│   ├── 01-Machine-Learning/
+│   ├── 02-Deep-Learning/
+│   ├── 03-Generative-AI/
+│   └── 04-Enterprise-AI-Applications/
+│
+└── 10-Corporate-Training-Materials/
+    ├── 01-Presentations/
+    ├── 02-Notes/
+    ├── 03-Coding-Exercises/
+    ├── 04-Assignments/
+    └── 05-Interview-Questions/
