@@ -10,8 +10,10 @@ AI-ML-Learning/
 │   │   ├── 05-Broadcasting/
 │   │   ├── 06-Mathematical-Operations/
 │   │   ├── 07-Statistical-Functions/
-│   │   ├── 08-Assignments/
-│   │   └── 09-Mini-Projects/
+│   │   ├── 08-Boolean-Indexing-Filtering/
+│   │   ├── 09-Sorting-Searching/
+│   │   ├── 10-Assignments/
+│   │   └── 11-Mini-Projects/
 │   │
 │   ├── 03-Pandas/
 │   ├── 04-Matplotlib/
