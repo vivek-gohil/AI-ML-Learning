@@ -1,0 +1,20 @@
+[
+  {
+    "EmployeeID":101,
+    "Name":"Amit",
+    "Department":"IT",
+    "Salary":50000
+  },
+  {
+    "EmployeeID":102,
+    "Name":"Rahul",
+    "Department":"HR",
+    "Salary":45000
+  },
+  {
+    "EmployeeID":103,
+    "Name":"Priya",
+    "Department":"IT",
+    "Salary":60000
+  }
+]
