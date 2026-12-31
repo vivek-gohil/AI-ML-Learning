@@ -1,57 +1,341 @@
 02-Mathematics-For-ML/
 │
 ├── 01-Linear-Algebra/
+│   │
 │   ├── 01-Mathematical-Fundamentals/
+│   │   ├── 01-Introduction-To-Mathematics-For-ML.py
+│   │   ├── 02-Number-Systems.py
+│   │   ├── 03-Variables-And-Constants.py
+│   │   ├── 04-Mathematical-Expressions.py
+│   │   ├── 05-Arithmetic-Operations.py
+│   │   └── 06-Practice-Exercises.py
+│   │
 │   ├── 02-Algebra-Fundamentals/
+│   │   ├── 01-Introduction-To-Algebra.py
+│   │   ├── 02-Algebraic-Expressions.py
+│   │   ├── 03-Variables-And-Coefficients.py
+│   │   ├── 04-Algebraic-Equations.py
+│   │   ├── 05-Linear-Equations-And-Inequalities.py
+│   │   ├── 06-Exponents-And-Powers.py
+│   │   ├── 07-Logarithms.py
+│   │   ├── 08-Algebraic-Formulae.py
+│   │   └── 09-Practice-Exercises.py
+│   │
 │   ├── 03-Scalars-And-Vectors/
+│   │   ├── 01-Scalars-And-Vectors.py
+│   │   ├── 02-Vector-Representation.py
+│   │   ├── 03-Vector-Dimensions.py
+│   │   ├── 04-Row-And-Column-Vectors.py
+│   │   ├── 05-NumPy-Vector-Creation.py
+│   │   └── 06-Vector-Applications.py
+│   │
 │   ├── 04-Vector-Operations/
+│   │   ├── 01-Vector-Addition.py
+│   │   ├── 02-Vector-Subtraction.py
+│   │   ├── 03-Scalar-Multiplication.py
+│   │   ├── 04-Vector-Properties.py
+│   │   ├── 05-Zero-And-Unit-Vectors.py
+│   │   ├── 06-Linear-Combinations.py
+│   │   ├── 07-Vector-Spaces.py
+│   │   └── 08-NumPy-Vector-Operations.py
+│   │
 │   ├── 05-Dot-Product/
+│   │   ├── 01-Dot-Product.py
+│   │   ├── 02-Geometric-Interpretation.py
+│   │   ├── 03-Cosine-Similarity.py
+│   │   └── 04-Dot-Product-Applications.py
+│   │
 │   ├── 06-Vector-Magnitude/
+│   │   ├── 01-Vector-Magnitude.py
+│   │   ├── 02-Euclidean-Norm.py
+│   │   ├── 03-L1-And-L2-Norm.py
+│   │   └── 04-NumPy-Vector-Norms.py
+│   │
 │   ├── 07-Matrices/
+│   │   ├── 01-Matrix-Representation.py
+│   │   ├── 02-Matrix-Dimensions.py
+│   │   ├── 03-Types-Of-Matrices.py
+│   │   ├── 04-NumPy-Matrix-Creation.py
+│   │   ├── 05-Identity-Matrix.py
+│   │   ├── 06-Determinant.py
+│   │   ├── 07-Inverse-Matrix.py
+│   │   ├── 08-Singular-And-Non-Singular-Matrices.py
+│   │   └── 09-Eigenvalues-And-Eigenvectors.py
+│   │
 │   ├── 08-Matrix-Operations/
+│   │   ├── 01-Matrix-Addition-And-Subtraction.py
+│   │   ├── 02-Scalar-Multiplication.py
+│   │   ├── 03-Matrix-Multiplication.py
+│   │   ├── 04-Matrix-Multiplication-Rules.py
+│   │   ├── 05-Matrix-Properties.py
+│   │   ├── 06-Element-Wise-Multiplication.py
+│   │   ├── 07-Matrix-Transpose.py
+│   │   └── 08-NumPy-Matrix-Operations.py
+│   │
 │   ├── 09-Linear-Equations/
+│   │   ├── 01-Systems-Of-Linear-Equations.py
+│   │   ├── 02-Solving-Linear-Equations-Using-Matrices.py
+│   │   └── 03-NumPy-Linear-Equation-Solver.py
+│   │
 │   └── 10-Assignments/
+│       ├── 01-Linear-Algebra-Assignment.py
+│       └── 02-Linear-Algebra-Mini-Project.py
 │
 ├── 02-Statistics/
+│   │
 │   ├── 01-Introduction/
+│   │   ├── 01-Introduction-To-Statistics.py
+│   │   ├── 02-Descriptive-And-Inferential-Statistics.py
+│   │   ├── 03-Population-And-Sample.py
+│   │   ├── 04-Dataset-And-Types-Of-Data.py
+│   │   └── 05-Frequency-Distribution.py
+│   │
 │   ├── 02-Central-Tendency/
+│   │   ├── 01-Mean.py
+│   │   ├── 02-Weighted-Mean.py
+│   │   ├── 03-Median.py
+│   │   ├── 04-Mode.py
+│   │   └── 05-Central-Tendency-Using-Python.py
+│   │
 │   ├── 03-Dispersion/
+│   │   ├── 01-Range.py
+│   │   ├── 02-Variance.py
+│   │   ├── 03-Population-And-Sample-Variance.py
+│   │   ├── 04-Standard-Deviation.py
+│   │   ├── 05-Absolute-Deviation.py
+│   │   └── 06-Dispersion-Using-Python.py
+│   │
 │   ├── 04-Percentiles-Quartiles/
+│   │   ├── 01-Percentiles.py
+│   │   ├── 02-Quartiles.py
+│   │   ├── 03-Interquartile-Range.py
+│   │   ├── 04-Five-Number-Summary.py
+│   │   ├── 05-Boxplot.py
+│   │   └── 06-Outlier-Detection.py
+│   │
 │   ├── 05-Covariance-Correlation/
+│   │   ├── 01-Covariance.py
+│   │   ├── 02-Positive-Negative-And-Zero-Covariance.py
+│   │   ├── 03-Correlation.py
+│   │   ├── 04-Pearson-Correlation.py
+│   │   ├── 05-Correlation-Matrix.py
+│   │   └── 06-Correlation-Vs-Causation.py
+│   │
 │   ├── 06-Distributions/
+│   │   ├── 01-Probability-Distributions.py
+│   │   ├── 02-Discrete-And-Continuous-Distributions.py
+│   │   ├── 03-Normal-Distribution.py
+│   │   ├── 04-Standard-Normal-Distribution.py
+│   │   ├── 05-Bell-Curve.py
+│   │   ├── 06-Z-Score.py
+│   │   └── 07-Standardization.py
+│   │
 │   └── 07-Assignments/
+│       ├── 01-Statistics-Assignment.py
+│       └── 02-Statistical-Data-Analysis-Project.py
 │
 ├── 03-Probability/
+│   │
 │   ├── 01-Probability-Basics/
+│   │   ├── 01-Introduction-To-Probability.py
+│   │   ├── 02-Random-Experiments.py
+│   │   ├── 03-Sample-Space-And-Outcomes.py
+│   │   ├── 04-Events-And-Equally-Likely-Events.py
+│   │   ├── 05-Probability-Scale.py
+│   │   └── 06-Complement-Of-An-Event.py
+│   │
 │   ├── 02-Probability-Rules/
+│   │   ├── 01-Addition-Rule.py
+│   │   ├── 02-Multiplication-Rule.py
+│   │   ├── 03-Mutually-Exclusive-Events.py
+│   │   ├── 04-Independent-Events.py
+│   │   ├── 05-Dependent-Events.py
+│   │   └── 06-Conditional-Event-Fundamentals.py
+│   │
 │   ├── 03-Conditional-Probability/
+│   │   ├── 01-Conditional-Probability.py
+│   │   ├── 02-Conditional-Probability-Formula.py
+│   │   ├── 03-Joint-Probability.py
+│   │   ├── 04-Marginal-Probability.py
+│   │   └── 05-Conditional-Probability-Applications.py
+│   │
 │   ├── 04-Bayes-Theorem/
+│   │   ├── 01-Bayes-Theorem.py
+│   │   ├── 02-Prior-Probability.py
+│   │   ├── 03-Likelihood-And-Evidence.py
+│   │   ├── 04-Posterior-Probability.py
+│   │   ├── 05-Bayes-Theorem-Applications.py
+│   │   └── 06-Naive-Bayes-Introduction.py
+│   │
 │   ├── 05-Random-Variables/
+│   │   ├── 01-Random-Variables.py
+│   │   ├── 02-Discrete-And-Continuous-Random-Variables.py
+│   │   ├── 03-Probability-Mass-Function.py
+│   │   ├── 04-Probability-Density-Function.py
+│   │   ├── 05-Cumulative-Distribution-Function.py
+│   │   ├── 06-Expected-Value.py
+│   │   └── 07-Variance-Of-Random-Variables.py
+│   │
 │   └── 06-Assignments/
+│       ├── 01-Probability-Assignment.py
+│       └── 02-Probability-Simulation-Project.py
 │
 ├── 04-Differentiation/
+│   │
 │   ├── 01-Functions/
+│   │   ├── 01-Introduction-To-Functions.py
+│   │   ├── 02-Independent-And-Dependent-Variables.py
+│   │   ├── 03-Function-Notation.py
+│   │   ├── 04-Domain-And-Range.py
+│   │   ├── 05-Linear-Functions.py
+│   │   ├── 06-Quadratic-Functions.py
+│   │   ├── 07-Polynomial-Functions.py
+│   │   ├── 08-Exponential-Functions.py
+│   │   └── 09-Logarithmic-Functions.py
+│   │
 │   ├── 02-Limits-And-Continuity/
+│   │   ├── 01-Introduction-To-Limits.py
+│   │   ├── 02-Graphical-Understanding-Of-Limits.py
+│   │   ├── 03-Left-And-Right-Hand-Limits.py
+│   │   ├── 04-Limit-Laws.py
+│   │   ├── 05-Continuity.py
+│   │   └── 06-Discontinuity.py
+│   │
 │   ├── 03-Derivatives/
+│   │   ├── 01-Introduction-To-Differentiation.py
+│   │   ├── 02-Rate-Of-Change.py
+│   │   ├── 03-Average-And-Instantaneous-Rate-Of-Change.py
+│   │   ├── 04-Slope-Of-A-Curve.py
+│   │   ├── 05-Derivative-Definition.py
+│   │   ├── 06-Derivatives-From-First-Principles.py
+│   │   └── 07-Geometric-Interpretation.py
+│   │
 │   ├── 04-Derivative-Rules/
+│   │   ├── 01-Constant-And-Power-Rules.py
+│   │   ├── 02-Sum-And-Difference-Rules.py
+│   │   ├── 03-Product-Rule.py
+│   │   ├── 04-Quotient-Rule.py
+│   │   ├── 05-Exponential-Derivatives.py
+│   │   ├── 06-Logarithmic-Derivatives.py
+│   │   ├── 07-Trigonometric-Derivatives.py
+│   │   └── 08-Derivative-Rules-Practice.py
+│   │
 │   ├── 05-Chain-Rule/
+│   │   ├── 01-Introduction-To-Chain-Rule.py
+│   │   ├── 02-Composite-Functions.py
+│   │   ├── 03-Inner-And-Outer-Functions.py
+│   │   ├── 04-Applying-Chain-Rule.py
+│   │   ├── 05-Multiple-Composite-Functions.py
+│   │   └── 06-Introduction-To-Backpropagation.py
+│   │
 │   ├── 06-Partial-Derivatives/
+│   │   ├── 01-Introduction-To-Multivariable-Functions.py
+│   │   ├── 02-Functions-With-Multiple-Variables.py
+│   │   ├── 03-Partial-Derivatives.py
+│   │   ├── 04-First-Order-Partial-Derivatives.py
+│   │   ├── 05-Second-Order-Partial-Derivatives.py
+│   │   ├── 06-Mixed-Partial-Derivatives.py
+│   │   └── 07-Higher-Order-Derivatives.py
+│   │
 │   ├── 07-Gradients/
+│   │   ├── 01-Introduction-To-Gradients.py
+│   │   ├── 02-Gradient-Vector.py
+│   │   ├── 03-Gradient-Calculation.py
+│   │   ├── 04-Geometric-Interpretation-Of-Gradients.py
+│   │   ├── 05-Directional-Derivatives.py
+│   │   ├── 06-Gradient-Of-Multivariable-Functions.py
+│   │   └── 07-Gradient-Based-Optimization.py
+│   │
 │   └── 08-Assignments/
+│       ├── 01-Differentiation-Assignment.py
+│       └── 02-Gradient-And-Derivative-Practice.py
 │
 ├── 05-Calculus/
+│   │
 │   ├── 01-Integration/
+│   │   ├── 01-Introduction-To-Integration.py
+│   │   ├── 02-Integration-As-Reverse-Differentiation.py
+│   │   ├── 03-Antiderivatives.py
+│   │   ├── 04-Basic-Integration-Rules.py
+│   │   ├── 05-Constant-Of-Integration.py
+│   │   ├── 06-Integration-Of-Polynomial-Functions.py
+│   │   └── 07-Integration-Of-Exponential-Functions.py
+│   │
 │   ├── 02-Definite-And-Indefinite-Integration/
+│   │   ├── 01-Indefinite-Integrals.py
+│   │   ├── 02-Definite-Integrals.py
+│   │   ├── 03-Limits-Of-Integration.py
+│   │   ├── 04-Fundamental-Theorem-Of-Calculus.py
+│   │   ├── 05-Properties-Of-Definite-Integrals.py
+│   │   └── 06-Basic-Integration-Techniques.py
+│   │
 │   ├── 03-Area-Under-Curve/
+│   │   ├── 01-Area-Under-A-Curve.py
+│   │   ├── 02-Area-Between-Curves.py
+│   │   ├── 03-Integration-And-Accumulation.py
+│   │   ├── 04-Numerical-Integration.py
+│   │   ├── 05-Trapezoidal-Rule.py
+│   │   └── 06-Probability-Density-Integration.py
+│   │
 │   ├── 04-Multivariable-Calculus/
+│   │   ├── 01-Introduction-To-Multivariable-Calculus.py
+│   │   ├── 02-Functions-Of-Multiple-Variables.py
+│   │   ├── 03-Partial-Derivatives-Revision.py
+│   │   ├── 04-Gradient-Of-Multivariable-Functions.py
+│   │   ├── 05-Level-Curves.py
+│   │   ├── 06-Level-Surfaces.py
+│   │   ├── 07-Hessian-Matrix.py
+│   │   └── 08-Multivariable-Calculus-Applications.py
+│   │
 │   ├── 05-Optimization/
+│   │   ├── 01-Introduction-To-Optimization.py
+│   │   ├── 02-Maximum-And-Minimum-Values.py
+│   │   ├── 03-Local-And-Global-Extrema.py
+│   │   ├── 04-Critical-Points.py
+│   │   ├── 05-First-Derivative-Test.py
+│   │   ├── 06-Second-Derivative-Test.py
+│   │   └── 07-Convex-And-Non-Convex-Functions.py
+│   │
 │   ├── 06-Gradient-Descent/
+│   │   ├── 01-Optimization-In-Machine-Learning.py
+│   │   ├── 02-Cost-And-Loss-Functions.py
+│   │   ├── 03-Introduction-To-Gradient-Descent.py
+│   │   ├── 04-Learning-Rate.py
+│   │   ├── 05-Batch-Gradient-Descent.py
+│   │   ├── 06-Stochastic-Gradient-Descent.py
+│   │   ├── 07-Mini-Batch-Gradient-Descent.py
+│   │   ├── 08-Gradient-Descent-Convergence.py
+│   │   └── 09-Neural-Network-Optimization.py
+│   │
 │   └── 07-Assignments/
+│       ├── 01-Calculus-Assignment.py
+│       └── 02-Gradient-Descent-Assignment.py
 │
 └── 06-Revision-And-Projects/
+    │
     ├── 01-Linear-Algebra-Revision/
+    │   └── 01-Linear-Algebra-Revision.py
+    │
     ├── 02-Statistics-Revision/
+    │   └── 01-Statistics-Revision.py
+    │
     ├── 03-Probability-Revision/
+    │   └── 01-Probability-Revision.py
+    │
     ├── 04-Differentiation-Revision/
+    │   └── 01-Differentiation-Revision.py
+    │
     ├── 05-Calculus-Revision/
+    │   └── 01-Calculus-Revision.py
+    │
     └── 06-Linear-Regression-From-Scratch/
+        ├── 01-Linear-Regression-Equation.py
+        ├── 02-Slope-And-Intercept.py
+        ├── 03-Predictions-And-Residuals.py
+        ├── 04-Sum-Of-Squared-Errors.py
+        ├── 05-Mean-Squared-Error.py
+        ├── 06-Linear-Regression-Cost-Function.py
+        ├── 07-Derivative-Of-Cost-Function.py
+        ├── 08-Gradient-Descent-For-Linear-Regression.py
+        ├── 09-Linear-Regression-Using-NumPy.py
+        └── 10-Compare-With-Scikit-Learn.py
