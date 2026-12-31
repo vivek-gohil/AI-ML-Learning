@@ -1,0 +1,670 @@
+# MATHEMATICS FOR MACHINE LEARNING
+## 35-Day Training Plan
+
+Total Duration: 35 Days
+Daily Learning Time: 2 Hours
+Total Learning Hours: 70 Hours
+Approach: 20% Theory + 80% Practical Learning
+Programming Language: Python
+Libraries: NumPy, Pandas, Matplotlib
+
+==================================================
+MODULE 1: MATHEMATICAL FUNDAMENTALS & LINEAR ALGEBRA
+DAYS 01–08
+==================================================
+
+DAY 01: NUMBER SYSTEMS AND MATHEMATICAL FUNDAMENTALS
+
+Topics:
+1. Introduction to Mathematics for Machine Learning
+2. Natural Numbers
+3. Whole Numbers
+4. Integers
+5. Rational Numbers
+6. Irrational Numbers
+7. Real Numbers
+8. Variables and Constants
+9. Mathematical Expressions
+10. Basic Arithmetic Operations
+
+Practical:
+- Solve basic mathematical problems.
+- Understand number representation using Python.
+
+DAY 02: ALGEBRA FUNDAMENTALS
+
+Topics:
+1. Introduction to Algebra
+2. Algebraic Expressions
+3. Variables and Coefficients
+4. Algebraic Equations
+5. Linear Equations
+6. Inequalities
+7. Exponents and Powers
+8. Logarithms
+9. Basic Algebraic Formulae
+
+Practical:
+- Solve algebraic equations manually.
+- Implement basic algebraic calculations using Python.
+
+DAY 03: INTRODUCTION TO LINEAR ALGEBRA
+
+Topics:
+1. Introduction to Linear Algebra
+2. Scalars
+3. Vectors
+4. Vector Representation
+5. Dimensions of Vectors
+6. Row Vectors
+7. Column Vectors
+8. Applications of Vectors in Machine Learning
+
+Practical:
+- Create vectors using NumPy.
+- Understand vector dimensions and shapes.
+
+DAY 04: VECTOR OPERATIONS
+
+Topics:
+1. Vector Addition
+2. Vector Subtraction
+3. Scalar Multiplication
+4. Vector Properties
+5. Zero Vector
+6. Unit Vector
+7. Linear Combinations
+8. Vector Space Fundamentals
+
+Practical:
+- Perform vector operations manually.
+- Implement vector operations using NumPy.
+
+DAY 05: DOT PRODUCT AND VECTOR MAGNITUDE
+
+Topics:
+1. Dot Product
+2. Geometric Interpretation of Dot Product
+3. Vector Magnitude
+4. Euclidean Norm
+5. L1 Norm
+6. L2 Norm
+7. Cosine Similarity
+8. Applications in Machine Learning
+
+Practical:
+- Calculate dot products.
+- Calculate vector magnitudes.
+- Implement cosine similarity using NumPy.
+
+DAY 06: INTRODUCTION TO MATRICES
+
+Topics:
+1. Introduction to Matrices
+2. Matrix Representation
+3. Rows and Columns
+4. Matrix Dimensions
+5. Square Matrices
+6. Rectangular Matrices
+7. Row Matrix
+8. Column Matrix
+9. Zero Matrix
+10. Diagonal Matrix
+
+Practical:
+- Create matrices using NumPy.
+- Explore matrix dimensions and shapes.
+
+DAY 07: MATRIX OPERATIONS
+
+Topics:
+1. Matrix Addition
+2. Matrix Subtraction
+3. Scalar Multiplication
+4. Matrix Multiplication
+5. Matrix Multiplication Rules
+6. Matrix Properties
+7. Element-wise Multiplication
+8. Matrix Transpose
+
+Practical:
+- Perform matrix operations manually.
+- Implement operations using NumPy.
+
+DAY 08: ADVANCED MATRIX FUNDAMENTALS
+
+Topics:
+1. Identity Matrix
+2. Matrix Determinant
+3. Matrix Inverse
+4. Singular and Non-Singular Matrices
+5. Systems of Linear Equations
+6. Solving Linear Equations using Matrices
+7. Eigenvalues
+8. Eigenvectors
+9. Introduction to Linear Algebra Applications in ML
+
+Practical:
+- Calculate determinants and inverses.
+- Solve linear equations using NumPy.
+- Calculate eigenvalues and eigenvectors.
+
+==================================================
+MODULE 2: STATISTICS
+DAYS 09–14
+==================================================
+
+DAY 09: INTRODUCTION TO STATISTICS
+
+Topics:
+1. Introduction to Statistics
+2. Descriptive Statistics
+3. Inferential Statistics
+4. Population
+5. Sample
+6. Dataset
+7. Types of Data
+8. Numerical Data
+9. Categorical Data
+10. Frequency Distribution
+
+Practical:
+- Explore a sample dataset using Pandas.
+- Identify numerical and categorical columns.
+
+DAY 10: MEASURES OF CENTRAL TENDENCY
+
+Topics:
+1. Mean
+2. Arithmetic Mean
+3. Weighted Mean
+4. Median
+5. Mode
+6. Comparison of Mean, Median and Mode
+7. Applications in Machine Learning
+
+Practical:
+- Calculate mean, median and mode manually.
+- Implement using NumPy and Pandas.
+
+DAY 11: MEASURES OF DISPERSION
+
+Topics:
+1. Range
+2. Variance
+3. Population Variance
+4. Sample Variance
+5. Standard Deviation
+6. Absolute Deviation
+7. Understanding Data Spread
+8. Applications in Machine Learning
+
+Practical:
+- Calculate variance and standard deviation.
+- Compare the spread of different datasets.
+- Implement using NumPy.
+
+DAY 12: PERCENTILES AND QUARTILES
+
+Topics:
+1. Percentiles
+2. Quartiles
+3. First Quartile (Q1)
+4. Second Quartile (Q2)
+5. Third Quartile (Q3)
+6. Interquartile Range (IQR)
+7. Five-Number Summary
+8. Box Plot
+9. Outlier Detection
+
+Practical:
+- Calculate quartiles and percentiles.
+- Identify outliers using IQR.
+- Visualize data using Matplotlib.
+
+DAY 13: COVARIANCE AND CORRELATION
+
+Topics:
+1. Introduction to Covariance
+2. Positive Covariance
+3. Negative Covariance
+4. Zero Covariance
+5. Introduction to Correlation
+6. Pearson Correlation Coefficient
+7. Correlation Matrix
+8. Correlation vs Causation
+
+Practical:
+- Calculate covariance.
+- Calculate correlation coefficients.
+- Generate correlation matrices using Pandas.
+
+DAY 14: PROBABILITY DISTRIBUTIONS AND NORMAL DISTRIBUTION
+
+Topics:
+1. Introduction to Probability Distributions
+2. Discrete Distributions
+3. Continuous Distributions
+4. Normal Distribution
+5. Standard Normal Distribution
+6. Bell Curve
+7. Z-Score
+8. Standardization
+9. Applications in Machine Learning
+
+Practical:
+- Generate normally distributed data.
+- Calculate Z-scores.
+- Visualize normal distributions using Matplotlib.
+
+==================================================
+MODULE 3: PROBABILITY
+DAYS 15–19
+==================================================
+
+DAY 15: PROBABILITY FUNDAMENTALS
+
+Topics:
+1. Introduction to Probability
+2. Random Experiments
+3. Sample Space
+4. Outcomes
+5. Events
+6. Equally Likely Events
+7. Probability Scale
+8. Complementary Events
+
+Practical:
+- Solve probability problems manually.
+- Simulate coin tosses and dice rolls using Python.
+
+DAY 16: PROBABILITY RULES
+
+Topics:
+1. Addition Rule of Probability
+2. Multiplication Rule of Probability
+3. Mutually Exclusive Events
+4. Independent Events
+5. Dependent Events
+6. Conditional Event Fundamentals
+
+Practical:
+- Solve probability problems.
+- Implement basic probability simulations using Python.
+
+DAY 17: CONDITIONAL PROBABILITY
+
+Topics:
+1. Introduction to Conditional Probability
+2. Conditional Probability Formula
+3. Independent Events
+4. Dependent Events
+5. Joint Probability
+6. Marginal Probability
+7. Applications in Machine Learning
+
+Practical:
+- Solve conditional probability problems.
+- Understand probability relationships using Python.
+
+DAY 18: BAYES' THEOREM
+
+Topics:
+1. Introduction to Bayes' Theorem
+2. Bayes' Theorem Formula
+3. Prior Probability
+4. Likelihood
+5. Evidence
+6. Posterior Probability
+7. Bayes' Theorem Applications
+8. Introduction to Naive Bayes Classification
+
+Practical:
+- Solve Bayes' theorem problems manually.
+- Implement a simple Bayesian probability calculation using Python.
+
+DAY 19: RANDOM VARIABLES AND EXPECTED VALUE
+
+Topics:
+1. Introduction to Random Variables
+2. Discrete Random Variables
+3. Continuous Random Variables
+4. Probability Mass Function (PMF)
+5. Probability Density Function (PDF)
+6. Cumulative Distribution Function (CDF)
+7. Expected Value
+8. Variance of Random Variables
+
+Practical:
+- Calculate expected values.
+- Explore probability distributions using Python.
+
+==================================================
+MODULE 4: DIFFERENTIATION
+DAYS 20–26
+==================================================
+
+DAY 20: FUNCTIONS AND GRAPHS
+
+Topics:
+1. Introduction to Functions
+2. Independent and Dependent Variables
+3. Function Notation
+4. Domain
+5. Range
+6. Linear Functions
+7. Quadratic Functions
+8. Polynomial Functions
+9. Exponential Functions
+10. Logarithmic Functions
+
+Practical:
+- Evaluate mathematical functions.
+- Plot functions using Matplotlib.
+
+DAY 21: LIMITS AND CONTINUITY
+
+Topics:
+1. Introduction to Limits
+2. Understanding Limits Graphically
+3. Left-Hand Limit
+4. Right-Hand Limit
+5. Limit Laws
+6. Continuity
+7. Discontinuity
+8. Applications of Limits
+
+Practical:
+- Solve basic limit problems.
+- Visualize function behaviour using Python.
+
+DAY 22: INTRODUCTION TO DERIVATIVES
+
+Topics:
+1. Introduction to Differentiation
+2. Rate of Change
+3. Average Rate of Change
+4. Instantaneous Rate of Change
+5. Slope of a Curve
+6. Derivative Definition
+7. Derivative from First Principles
+8. Geometric Interpretation of Derivatives
+
+Practical:
+- Calculate simple derivatives manually.
+- Visualize slopes and tangent lines using Python.
+
+DAY 23: DERIVATIVE RULES
+
+Topics:
+1. Constant Rule
+2. Power Rule
+3. Sum Rule
+4. Difference Rule
+5. Product Rule
+6. Quotient Rule
+7. Derivatives of Exponential Functions
+8. Derivatives of Logarithmic Functions
+9. Derivatives of Basic Trigonometric Functions
+
+Practical:
+- Solve derivative problems manually.
+- Verify results using SymPy.
+
+DAY 24: CHAIN RULE
+
+Topics:
+1. Introduction to Chain Rule
+2. Composite Functions
+3. Inner and Outer Functions
+4. Chain Rule Formula
+5. Step-by-Step Derivation
+6. Multiple Composite Functions
+7. Applications in Machine Learning
+8. Introduction to Backpropagation
+
+Practical:
+- Solve chain rule problems.
+- Understand derivative flow through nested functions.
+
+DAY 25: PARTIAL DERIVATIVES
+
+Topics:
+1. Introduction to Multivariable Functions
+2. Functions with Multiple Variables
+3. Partial Derivatives
+4. First-Order Partial Derivatives
+5. Second-Order Partial Derivatives
+6. Mixed Partial Derivatives
+7. Higher-Order Derivatives
+8. Applications in Machine Learning
+
+Practical:
+- Calculate partial derivatives manually.
+- Implement symbolic differentiation using SymPy.
+
+DAY 26: GRADIENTS
+
+Topics:
+1. Introduction to Gradients
+2. Gradient Vector
+3. Gradient Calculation
+4. Geometric Interpretation of Gradients
+5. Directional Derivatives
+6. Gradient of Multivariable Functions
+7. Introduction to Gradient-Based Optimization
+
+Practical:
+- Calculate gradients.
+- Visualize gradients using Python.
+- Understand gradient direction.
+
+==================================================
+MODULE 5: CALCULUS AND OPTIMIZATION
+DAYS 27–32
+==================================================
+
+DAY 27: INTRODUCTION TO INTEGRATION
+
+Topics:
+1. Introduction to Integration
+2. Integration as Reverse Differentiation
+3. Antiderivatives
+4. Basic Integration Rules
+5. Constant of Integration
+6. Integration of Polynomial Functions
+7. Integration of Exponential Functions
+
+Practical:
+- Solve basic integration problems.
+- Verify integration using SymPy.
+
+DAY 28: DEFINITE AND INDEFINITE INTEGRATION
+
+Topics:
+1. Indefinite Integrals
+2. Definite Integrals
+3. Limits of Integration
+4. Fundamental Theorem of Calculus
+5. Properties of Definite Integrals
+6. Basic Integration Techniques
+
+Practical:
+- Solve definite and indefinite integration problems.
+- Calculate integrals using Python.
+
+DAY 29: APPLICATIONS OF INTEGRATION
+
+Topics:
+1. Area Under a Curve
+2. Area Between Curves
+3. Integration and Accumulation
+4. Numerical Integration
+5. Trapezoidal Rule
+6. Introduction to Probability Density Integration
+7. Applications in Data Science
+
+Practical:
+- Calculate area under curves.
+- Implement numerical integration.
+- Visualize integration using Matplotlib.
+
+DAY 30: MULTIVARIABLE CALCULUS
+
+Topics:
+1. Introduction to Multivariable Calculus
+2. Functions of Multiple Variables
+3. Partial Derivatives Revision
+4. Gradient of Multivariable Functions
+5. Level Curves
+6. Level Surfaces
+7. Introduction to Hessian Matrix
+8. Applications in Machine Learning
+
+Practical:
+- Explore multivariable functions.
+- Calculate gradients and Hessian matrices.
+- Visualize mathematical surfaces.
+
+DAY 31: MAXIMA, MINIMA AND OPTIMIZATION
+
+Topics:
+1. Introduction to Optimization
+2. Maximum and Minimum Values
+3. Local Maximum
+4. Local Minimum
+5. Global Maximum
+6. Global Minimum
+7. Critical Points
+8. First Derivative Test
+9. Second Derivative Test
+10. Convex and Non-Convex Functions
+
+Practical:
+- Identify maxima and minima.
+- Visualize optimization problems using Python.
+
+DAY 32: OPTIMIZATION TECHNIQUES AND GRADIENT DESCENT
+
+Topics:
+1. Introduction to Optimization in ML
+2. Cost Functions
+3. Loss Functions
+4. Gradient Descent
+5. Learning Rate
+6. Batch Gradient Descent
+7. Stochastic Gradient Descent
+8. Mini-Batch Gradient Descent
+9. Convergence
+10. Introduction to Optimization in Neural Networks
+
+Practical:
+- Implement Gradient Descent from scratch using Python.
+- Visualize the optimization process.
+- Understand the impact of learning rate.
+
+==================================================
+MODULE 6: REVISION AND PRACTICAL APPLICATIONS
+DAYS 33–35
+==================================================
+
+DAY 33: LINEAR ALGEBRA, STATISTICS AND PROBABILITY REVISION
+
+Topics:
+1. Revision of Vectors and Matrices
+2. Revision of Vector Operations
+3. Revision of Matrix Operations
+4. Revision of Mean, Median and Mode
+5. Revision of Variance and Standard Deviation
+6. Revision of Covariance and Correlation
+7. Revision of Probability
+8. Revision of Bayes' Theorem
+
+Practical:
+- Solve mathematical exercises.
+- Perform statistical analysis using NumPy and Pandas.
+- Complete a combined Python exercise.
+
+DAY 34: DIFFERENTIATION AND CALCULUS REVISION
+
+Topics:
+1. Revision of Functions
+2. Revision of Limits
+3. Revision of Derivatives
+4. Revision of Chain Rule
+5. Revision of Partial Derivatives
+6. Revision of Gradients
+7. Revision of Integration
+8. Revision of Optimization
+
+Practical:
+- Solve derivative and integration problems.
+- Implement mathematical functions using Python.
+- Visualize gradients and optimization.
+
+DAY 35: MATHEMATICS BEHIND LINEAR REGRESSION AND GRADIENT DESCENT
+
+Topics:
+1. Mathematical Foundation of Linear Regression
+2. Simple Linear Regression Equation
+3. Slope and Intercept
+4. Prediction Function
+5. Residuals and Prediction Errors
+6. Sum of Squared Errors
+7. Mean Squared Error
+8. Cost Function
+9. Derivative of Cost Function
+10. Gradient Descent
+11. Learning Rate
+12. Mathematical Optimization of Linear Regression
+
+Practical:
+- Implement Linear Regression from scratch using NumPy.
+- Calculate predictions manually.
+- Calculate Mean Squared Error.
+- Implement Gradient Descent.
+- Visualize the cost function.
+- Compare the implementation with Scikit-learn Linear Regression.
+
+==================================================
+DAILY LEARNING METHODOLOGY
+==================================================
+
+Total Daily Duration: 120 Minutes
+
+1. Concept Explanation                 : 30 Minutes
+2. Mathematical Formulas and Derivations: 25 Minutes
+3. Manual Problem Solving              : 30 Minutes
+4. Python / NumPy Implementation       : 25 Minutes
+5. ML Applications and Revision        : 10 Minutes
+
+Total                                  : 120 Minutes
+
+==================================================
+ASSESSMENT AND COMPLETION CRITERIA
+==================================================
+
+At the end of every module:
+
+1. Complete mathematical exercises.
+2. Complete Python implementation exercises.
+3. Understand the relationship between mathematics and ML.
+4. Complete a module-level assessment.
+5. Revise difficult concepts.
+
+FINAL LEARNING OUTCOMES:
+
+After completing this training programme, you should be able to:
+
+1. Understand mathematical concepts required for Machine Learning.
+2. Perform basic and intermediate mathematical calculations.
+3. Understand vectors and matrices used in ML algorithms.
+4. Understand statistical measures and probability distributions.
+5. Understand derivatives, partial derivatives and gradients.
+6. Understand integration and optimization fundamentals.
+7. Implement mathematical operations using Python and NumPy.
+8. Understand the mathematical foundation of Linear Regression.
+9. Understand Gradient Descent and optimization.
+10. Build a mathematical foundation for Deep Learning, NLP, Transformers and LLMs.
+
+END OF TRAINING PLAN

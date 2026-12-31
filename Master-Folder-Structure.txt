@@ -149,6 +149,78 @@ AI-ML-Learning/
 │   │   ├── folder-structure.txt
 │   │   └── Pandas.pptx
 │   ├── 04-Matplotlib/
+│   │   ├── 01-Matplotlib-Basics/
+│   │   │   ├── 01_matplotlib_introduction.py
+│   │   │   ├── 02_pyplot_module.py
+│   │   │   ├── 03_figure_and_axes.py
+│   │   │   └── 04_matplotlib_configuration.py
+│   │   ├── 02-Basic-Plotting/
+│   │   │   ├── 01_line_plot.py
+│   │   │   ├── 02_bar_plot.py
+│   │   │   ├── 03_horizontal_bar_plot.py
+│   │   │   ├── 04_scatter_plot.py
+│   │   │   ├── 05_histogram.py
+│   │   │   └── 06_pie_chart.py
+│   │   ├── 03-Plot-Customization/
+│   │   │   ├── 01_plot_title.py
+│   │   │   ├── 02_axis_labels.py
+│   │   │   ├── 03_colors_and_styles.py
+│   │   │   ├── 04_line_styles_and_markers.py
+│   │   │   ├── 05_legend.py
+│   │   │   ├── 06_grid.py
+│   │   │   └── 07_axis_limits_and_ticks.py
+│   │   ├── 04-Figure-And-Subplots/
+│   │   │   ├── 01_figure_size.py
+│   │   │   ├── 02_subplot_basics.py
+│   │   │   ├── 03_multiple_subplots.py
+│   │   │   ├── 04_subplots_adjustment.py
+│   │   │   ├── 05_tight_layout.py
+│   │   │   └── 06_gridspec.py
+│   │   ├── 05-Advanced-Plotting/
+│   │   │   ├── 01_box_plot.py
+│   │   │   ├── 02_violin_plot.py
+│   │   │   ├── 03_area_plot.py
+│   │   │   ├── 04_stacked_bar_plot.py
+│   │   │   ├── 05_error_bar_plot.py
+│   │   │   ├── 06_step_plot.py
+│   │   │   └── 07_hexbin_plot.py
+│   │   ├── 06-Plotting-With-NumPy-And-Pandas/
+│   │   │   ├── 01_numpy_array_plotting.py
+│   │   │   ├── 02_pandas_series_plotting.py
+│   │   │   ├── 03_dataframe_plotting.py
+│   │   │   ├── 04_csv_data_visualization.py
+│   │   │   └── 05_real_world_dataset_visualization.py
+│   │   ├── 07-Annotations-And-Text/
+│   │   │   ├── 01_text_annotation.py
+│   │   │   ├── 02_arrow_annotation.py
+│   │   │   ├── 03_text_formatting.py
+│   │   │   └── 04_reference_lines.py
+│   │   ├── 08-Date-And-Time-Plotting/
+│   │   │   ├── 01_date_axis_plotting.py
+│   │   │   ├── 02_datetime_formatting.py
+│   │   │   └── 03_time_series_visualization.py
+│   │   ├── 09-Saving-And-Exporting/
+│   │   │   ├── 01_save_figure.py
+│   │   │   ├── 02_export_formats.py
+│   │   │   └── 03_dpi_and_image_quality.py
+│   │   ├── 10-Assignments/
+│   │   │   ├── 01_line_plot_assignment.py
+│   │   │   ├── 02_bar_plot_assignment.py
+│   │   │   ├── 03_scatter_plot_assignment.py
+│   │   │   ├── 04_histogram_assignment.py
+│   │   │   ├── 05_pie_chart_assignment.py
+│   │   │   ├── 06_subplots_assignment.py
+│   │   │   ├── 07_dataframe_visualization_assignment.py
+│   │   │   └── 08_advanced_plotting_assignment.py
+│   │   ├── 11-Mini-Projects/
+│   │   │   ├── 01_student_performance_visualization.py
+│   │   │   ├── 02_sales_data_visualization.py
+│   │   │   └── 03_employee_salary_visualization.py
+│   │   ├── data/
+│   │   │   ├── employee_data.csv
+│   │   │   ├── sales_data.csv
+│   │   │   └── student_performance.csv
+│   │   └── folder-structure.txt
 │   └── 05-Seaborn/
 │
 ├── 02-Mathematics-For-ML/

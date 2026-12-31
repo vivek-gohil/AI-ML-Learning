@@ -1,0 +1,57 @@
+02-Mathematics-For-ML/
+│
+├── 01-Linear-Algebra/
+│   ├── 01-Mathematical-Fundamentals/
+│   ├── 02-Algebra-Fundamentals/
+│   ├── 03-Scalars-And-Vectors/
+│   ├── 04-Vector-Operations/
+│   ├── 05-Dot-Product/
+│   ├── 06-Vector-Magnitude/
+│   ├── 07-Matrices/
+│   ├── 08-Matrix-Operations/
+│   ├── 09-Linear-Equations/
+│   └── 10-Assignments/
+│
+├── 02-Statistics/
+│   ├── 01-Introduction/
+│   ├── 02-Central-Tendency/
+│   ├── 03-Dispersion/
+│   ├── 04-Percentiles-Quartiles/
+│   ├── 05-Covariance-Correlation/
+│   ├── 06-Distributions/
+│   └── 07-Assignments/
+│
+├── 03-Probability/
+│   ├── 01-Probability-Basics/
+│   ├── 02-Probability-Rules/
+│   ├── 03-Conditional-Probability/
+│   ├── 04-Bayes-Theorem/
+│   ├── 05-Random-Variables/
+│   └── 06-Assignments/
+│
+├── 04-Differentiation/
+│   ├── 01-Functions/
+│   ├── 02-Limits-And-Continuity/
+│   ├── 03-Derivatives/
+│   ├── 04-Derivative-Rules/
+│   ├── 05-Chain-Rule/
+│   ├── 06-Partial-Derivatives/
+│   ├── 07-Gradients/
+│   └── 08-Assignments/
+│
+├── 05-Calculus/
+│   ├── 01-Integration/
+│   ├── 02-Definite-And-Indefinite-Integration/
+│   ├── 03-Area-Under-Curve/
+│   ├── 04-Multivariable-Calculus/
+│   ├── 05-Optimization/
+│   ├── 06-Gradient-Descent/
+│   └── 07-Assignments/
+│
+└── 06-Revision-And-Projects/
+    ├── 01-Linear-Algebra-Revision/
+    ├── 02-Statistics-Revision/
+    ├── 03-Probability-Revision/
+    ├── 04-Differentiation-Revision/
+    ├── 05-Calculus-Revision/
+    └── 06-Linear-Regression-From-Scratch/
