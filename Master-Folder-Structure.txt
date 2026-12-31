@@ -4,18 +4,150 @@ AI-ML-Learning/
 │   ├── 01-Python-Revision/
 │   ├── 02-NumPy/
 │   │   ├── 01-Basics/
+│   │   │   ├── 01_array_dimensions.py
+│   │   │   └── 02_array_attributes.py
 │   │   ├── 02-Array-Creation/
+│   │   │   └── 01_array_creation.py
 │   │   ├── 03-Indexing-Slicing/
+│   │   │   └── 01_array_indexing.py
 │   │   ├── 04-Reshaping/
+│   │   │   └── 01_array_reshaping.py
 │   │   ├── 05-Broadcasting/
+│   │   │   └── 01_broadcasting.py
 │   │   ├── 06-Mathematical-Operations/
+│   │   │   └── 01_mathematical_operations.py
 │   │   ├── 07-Statistical-Functions/
+│   │   │   └── 01_statistical_functions.py
 │   │   ├── 08-Boolean-Indexing-Filtering/
+│   │   │   └── 01_boolean_indexing.py
 │   │   ├── 09-Sorting-Searching/
-│   │   ├── 10-Assignments/
-│   │   └── 11-Mini-Projects/
-│   │
+│   │   │   └── 01_sorting_searching.py
+│   │   ├── 10-Assignment/
+│   │   │   ├── 01_numpy_assignment.py
+│   │   │   ├── 02_array_attributes_assignment.py
+│   │   │   ├── 03_array_creation_assignment.py
+│   │   │   ├── 04_indexing_slicing_assignment.py
+│   │   │   ├── 05_reshaping_assignment.py
+│   │   │   ├── 06_broadcasting_assignment.py
+│   │   │   ├── 07_mathematical_operations_assignment.py
+│   │   │   ├── 08_statistical_functions_assignment.py
+│   │   │   ├── 09_boolean_indexing_assignment.py
+│   │   │   └── 10_sorting_searching_assignment.py
+│   │   └── 11-Mini-Project/
+│   │       └── 01_student_performance_analysis.py
 │   ├── 03-Pandas/
+│   │   ├── 01-Series/
+│   │   │   ├── 01_series_basics.py
+│   │   │   ├── 02_series_indexing.py
+│   │   │   └── 03_series_operations.py
+│   │   ├── 02-DataFrame/
+│   │   │   ├── 01_dataframe_basics.py
+│   │   │   ├── 02_dataframe_creation.py
+│   │   │   └── 03_dataframe_attributes.py
+│   │   ├── 03-DataFrame-Attributes/
+│   │   │   ├── 01_dataframe_shape.py
+│   │   │   ├── 02_dataframe_size_ndim.py
+│   │   │   ├── 03_dataframe_index_columns.py
+│   │   │   ├── 04_dataframe_dtypes.py
+│   │   │   ├── 05_dataframe_values_axes.py
+│   │   │   ├── 06_dataframe_transpose.py
+│   │   │   ├── 07_dataframe_info.py
+│   │   │   └── 08_dataframe_describe.py
+│   │   ├── 04-Reading-Data/
+│   │   │   ├── 01_read_csv.py
+│   │   │   ├── 02_read_excel.py
+│   │   │   ├── 03_read_json.py
+│   │   │   ├── 04_read_sql.py
+│   │   │   └── 05_read_html.py
+│   │   ├── 05-Data-Inspection/
+│   │   │   ├── 01_head_tail.py
+│   │   │   ├── 02_sample.py
+│   │   │   ├── 03_info.py
+│   │   │   ├── 04_describe.py
+│   │   │   ├── 05_value_counts.py
+│   │   │   └── 06_unique_nunique.py
+│   │   ├── 06-Selection-Indexing/
+│   │   │   ├── 01_select_columns.py
+│   │   │   ├── 02_select_rows_loc.py
+│   │   │   ├── 03_select_rows_iloc.py
+│   │   │   ├── 04_select_multiple_columns.py
+│   │   │   ├── 05_select_multiple_rows.py
+│   │   │   └── 06_set_reset_index.py
+│   │   ├── 07-Filtering/
+│   │   │   ├── 01_comparison_filtering.py
+│   │   │   ├── 02_multiple_conditions.py
+│   │   │   ├── 03_and_or_not_operators.py
+│   │   │   ├── 04_isin_filtering.py
+│   │   │   ├── 05_between_filtering.py
+│   │   │   └── 06_string_filtering.py
+│   │   ├── 08-Handling-Missing-Data/
+│   │   │   ├── 01_detect_missing_values.py
+│   │   │   ├── 02_isnull_notnull.py
+│   │   │   ├── 03_dropna.py
+│   │   │   ├── 04_fillna.py
+│   │   │   ├── 05_interpolate.py
+│   │   │   └── 06_missing_data_assignment.py
+│   │   ├── 09-Data-Transformation/
+│   │   │   ├── 01_rename_columns.py
+│   │   │   ├── 02_add_drop_columns.py
+│   │   │   ├── 03_apply_function.py
+│   │   │   ├── 04_map_replace.py
+│   │   │   ├── 05_type_conversion.py
+│   │   │   ├── 06_string_operations.py
+│   │   │   └── 07_data_transformation_assignment.py
+│   │   ├── 10-Sorting-Ranking/
+│   │   │   ├── 01_sort_values.py
+│   │   │   ├── 02_sort_index.py
+│   │   │   ├── 03_rank.py
+│   │   │   └── 04_sorting_ranking_assignment.py
+│   │   ├── 11-GroupBy-Aggregation/
+│   │   │   ├── 01_groupby_basics.py
+│   │   │   ├── 02_single_column_grouping.py
+│   │   │   ├── 03_multiple_column_grouping.py
+│   │   │   ├── 04_aggregation_functions.py
+│   │   │   ├── 05_agg_function.py
+│   │   │   ├── 06_transform.py
+│   │   │   └── 07_groupby_assignment.py
+│   │   ├── 12-Merging-Joining/
+│   │   │   ├── 01_concat.py
+│   │   │   ├── 02_merge_inner.py
+│   │   │   ├── 03_merge_left_right_outer.py
+│   │   │   ├── 04_join.py
+│   │   │   ├── 05_merge_on_multiple_columns.py
+│   │   │   └── 06_merging_assignment.py
+│   │   ├── 13-Date-String-Operations/
+│   │   │   ├── 01_datetime_basics.py
+│   │   │   ├── 02_datetime_components.py
+│   │   │   ├── 03_datetime_filtering.py
+│   │   │   ├── 04_string_methods.py
+│   │   │   └── 05_date_string_assignment.py
+│   │   ├── 14-Exporting-Data/
+│   │   │   ├── 01_to_csv.py
+│   │   │   ├── 02_to_excel.py
+│   │   │   ├── 03_to_json.py
+│   │   │   └── 04_to_sql.py
+│   │   ├── 15-Assignments/
+│   │   │   ├── 01_employee_data_analysis.py
+│   │   │   ├── 01_series_assignment.py
+│   │   │   ├── 02_sales_data_analysis.py
+│   │   │   ├── 02_series_indexing.py
+│   │   │   ├── 03_series_operations_assignment.py
+│   │   │   ├── 03_student_performance_analysis.py
+│   │   │   ├── 04_dataframe_assignment.py
+│   │   │   ├── 05_dataframe_creation_assignment.py
+│   │   │   └── 06_dataframe_attributes_assignment.py
+│   │   ├── 16-Mini-Project/
+│   │   │   ├── 01_sales_data_analysis.py
+│   │   │   └── 02_employee_data_analysis.py
+│   │   ├── data/
+│   │   │   ├── employee_names.csv
+│   │   │   ├── employees_columns.json
+│   │   │   ├── employees_export.csv
+│   │   │   ├── employees_export.db
+│   │   │   ├── employees_export.xlsx
+│   │   │   └── employees_records.json
+│   │   ├── folder-structure.txt
+│   │   └── Pandas.pptx
 │   ├── 04-Matplotlib/
 │   └── 05-Seaborn/
 │
